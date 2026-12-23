@@ -200,3 +200,17 @@ pre code { white-space: pre; }
   body { background: #fff; color: #000; }
   .page-shell { display: block; }
 }
+
+.mermaid-diagram{overflow-x:auto;padding:.8rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--panel)}
+pre.mermaid{background:transparent;border:0;padding:0;margin:0;color:var(--text)}
+.code-annotation{display:inline-grid;place-items:center;min-width:1.05em;height:1.05em;padding:0 .18em;margin-left:.22em;border-radius:999px;background:var(--accent);color:#fff;font:700 .68em/1 var(--mono);vertical-align:super;cursor:help}
+.code-annotations{margin:.35rem 0 1rem;padding-left:1.4rem}
+.code-annotations li.annotation-item{position:relative;padding-left:1rem;color:var(--muted);font-size:.86rem}
+.annotation-badge{display:inline-grid;place-items:center;min-width:1.2em;height:1.2em;margin-right:.35rem;margin-left:-1.25rem;border-radius:999px;background:var(--accent);color:#fff;font:700 .68em/1 var(--mono);vertical-align:middle}
+
+.source-link{margin-left:.45rem;font:600 .68rem/1 var(--mono,ui-monospace,monospace);text-decoration:none;color:var(--muted);border:1px solid var(--border,var(--bd,#ccd));border-radius:999px;padding:.12rem .4rem}.source-link:hover{color:var(--accent);border-color:var(--accent)}
+
+.prose :not(pre) > code,.prose a,.doc-contents code,.doc-heading .doc-object-name,.source-link{overflow-wrap:anywhere;word-break:break-word}
+.prose li,.prose p,.prose td,.prose th{overflow-wrap:break-word}
+
+.toc-link{display:block;min-height:24px;line-height:1.5;padding-top:4px;padding-bottom:4px}

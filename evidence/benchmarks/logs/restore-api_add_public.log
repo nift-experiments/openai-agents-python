@@ -1,121 +1,108 @@
 + /usr/local/bin/nift build
 Documentation preparation already completed.
-rebuild causes:
-  ↳ dependency changed: generated/data/routes/ja/ref/agent_output/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ja/ref/extensions/memory/dapr_session/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ja/ref/mcp/manager/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ja/ref/realtime/agent/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ja/ref/realtime/runner/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ja/ref/realtime/session/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ja/ref/result/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ja/ref/run/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ja/ref/tracing/processor_interface/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ja/ref/tracing/spans/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ja/ref/tracing/traces/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ja/ref/usage/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ko/ref/agent_output/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ko/ref/extensions/memory/dapr_session/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ko/ref/mcp/manager/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ko/ref/realtime/agent/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ko/ref/realtime/runner/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ko/ref/realtime/session/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ko/ref/result/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ko/ref/run/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ko/ref/tracing/processor_interface/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ko/ref/tracing/spans/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ko/ref/tracing/traces/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ko/ref/usage/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ref/agent_output/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ref/extensions/memory/dapr_session/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ref/mcp/manager/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ref/realtime/agent/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ref/realtime/runner/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ref/realtime/session/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ref/result/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ref/run/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ref/tracing/processor_interface/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ref/tracing/spans/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ref/tracing/traces/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/ref/usage/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/zh/ref/agent_output/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/zh/ref/extensions/memory/dapr_session/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/zh/ref/mcp/manager/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/zh/ref/realtime/agent/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/zh/ref/realtime/runner/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/zh/ref/realtime/session/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/zh/ref/result/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/zh/ref/run/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/zh/ref/tracing/processor_interface/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/zh/ref/tracing/spans/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/zh/ref/tracing/traces/index.json → 1 file
-  ↳ dependency changed: generated/data/routes/zh/ref/usage/index.json → 1 file
-affected files: ja/ref/agent_output/index, ja/ref/extensions/memory/dapr_session/index, ja/ref/mcp/manager/index, ja/ref/realtime/agent/index, ja/ref/realtime/runner/index  +43 more
-📦 48 files rebuilt successfully
-time taken: 0.209104 seconds
+built ja/ref/agent_output/index
+    ↳ dependency changed: generated/data/routes/ja/ref/agent_output/index.json
+built ko/ref/agent_output/index
+    ↳ dependency changed: generated/data/routes/ko/ref/agent_output/index.json
+built ref/agent_output/index
+    ↳ dependency changed: generated/data/routes/ref/agent_output/index.json
+built zh/ref/agent_output/index
+    ↳ dependency changed: generated/data/routes/zh/ref/agent_output/index.json
+📦 4 files rebuilt successfully
+time taken: 0.183671 seconds
 {
   "pipeline": "faithful",
   "project": "openai-agents-python",
-  "nift_bin": "/usr/local/bin/nift",
+  "nift_manifest": "r2",
   "assets": {
-    "seconds": 0.003,
+    "seconds": 0.002,
     "copied": 0
   },
-  "api_extract_seconds": 7.066,
-  "prepare_seconds": 0.674,
-  "prepare": {
-    "phase": "content",
-    "content": {
-      "pages": 1173,
-      "rendered": 48,
-      "skipped": 1124,
-      "api_files": 252,
-      "missing_crossrefs": 0,
+  "api_extract_seconds": 2.818,
+  "api": {
+    "changed": true,
+    "seconds": 2.754,
+    "extract": {
+      "pages": 252,
+      "rendered": 1,
+      "skipped": 251,
+      "crossrefs": 33382,
+      "seconds": 2.326,
+      "warnings": 0,
       "timings": {
-        "total": 0.473
+        "griffe_load": 1.767,
+        "plan": 0.289,
+        "render": 0.055
       }
+    },
+    "api_files": 252
+  },
+  "prepare_seconds": 0.358,
+  "prepare": {
+    "pages": 1173,
+    "rendered": 4,
+    "skipped": 1169,
+    "api_files": 252,
+    "route_set_changed": false,
+    "english_changed": true,
+    "manifest_changed": true,
+    "search_locales": [
+      "en",
+      "ja",
+      "ko",
+      "zh"
+    ],
+    "timings": {
+      "nav": 0.0323,
+      "guides": 0.065,
+      "api": 0.134,
+      "search_records": 0.0719,
+      "total": 0.3523
     }
   },
-  "nift_build_seconds": 0.214,
   "prune": {
-    "seconds": 0.117,
-    "removed": 0
+    "seconds": 0.0,
+    "removed": 0,
+    "skipped": true
   },
+  "nift_build_seconds": 0.188,
   "search": {
-    "seconds": 0.112,
+    "seconds": 0.069,
     "records": {
       "en": 293,
       "ja": 293,
       "ko": 293,
       "zh": 293
     },
-    "bytes": 3048931
+    "bytes": 3182111,
+    "changed": true,
+    "skipped": false
   },
   "exports": {
-    "seconds": 0.266,
-    "urls": 1172
+    "seconds": 0.034,
+    "urls": 1172,
+    "skipped": false
   },
-  "total_seconds": 8.453,
-  "html_pages": 1173,
-  "output_bytes": 50694820
+  "total_seconds": 3.492
 }
 	Command being timed: "/root/campaign/repos/openai-agents-python/.venv/bin/python scripts/build.py"
-	User time (seconds): 8.02
-	System time (seconds): 0.98
-	Percent of CPU this job got: 104%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.61
+	User time (seconds): 3.74
+	System time (seconds): 0.88
+	Percent of CPU this job got: 129%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.56
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 101808
+	Maximum resident set size (kbytes): 103824
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 0
-	Minor (reclaiming a frame) page faults: 97465
-	Voluntary context switches: 2118
-	Involuntary context switches: 155
+	Minor (reclaiming a frame) page faults: 92837
+	Voluntary context switches: 1978
+	Involuntary context switches: 95
 	Swaps: 0
 	File system inputs: 0
-	File system outputs: 35968
+	File system outputs: 28760
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
